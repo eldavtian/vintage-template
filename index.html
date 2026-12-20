@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Հարսանեկան հրավեր</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Armenian:wght@200;300;400;500&family=Cormorant+Garamond:ital,wght@0,400;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+
+<!-- SCREEN 1: ENVELOPE -->
+<div class="intro" id="intro">
+  <p class="intro-from" data-i="ui.envelope.from"></p>
+  <!-- <p class="intro-names" data-i="couple.names"></p> -->
+  <div class="env-wrap">
+    <button class="envelope" id="envelopeBtn" type="button" data-label="ui.envelope.hint">
+      <span class="env-back"></span>
+      <span class="env-card"><span data-i="ui.envelope.cardLine"></span><b data-i="couple.names"></b></span>
+      <span class="env-front"></span>
+      <span class="env-flap"><span class="flap-shape"></span></span>
+      <img class="seal" id="sealImg" alt="">
+    </button>
+    <img class="calla" id="callaImg" alt="">
+  </div>
+  <p class="intro-hint" data-i="ui.envelope.hint"></p>
+</div>
+
+<main class="page" id="page">
+
+  <!-- SCREEN 2: HERO -->
+  <section class="hero photo" id="hero">
+    <div class="plaque">
+      <svg class="plaque-bg" id="plaqueSvg" viewBox="0 0 400 480" aria-hidden="true"></svg>
+      <div class="plaque-text">
+        <p class="small" data-i="ui.hero.lead"></p>
+        <h1 class="names" data-i="couple.names"></h1>
+        <p class="small" id="heroDate"></p>
+        <!-- <p class="small" data-i="wedding.place"></p> -->
+      </div>
+    </div>
+  </section>
+  <section class="paper intro-text"><p data-i="couple.invitationText"></p></section>
+
+  <!-- SCREEN 3: COUNTDOWN + DATE -->
+  <section class="wine center" id="countdown">
+    <h2 class="script" data-i="ui.countdown.title"></h2>
+    <div class="count" id="count" aria-live="off">
+      <div><b id="cd-d">0</b><span data-i="ui.countdown.days"></span></div><i>:</i>
+      <div><b id="cd-h">00</b><span data-i="ui.countdown.hours"></span></div><i>:</i>
+      <div><b id="cd-m">00</b><span data-i="ui.countdown.minutes"></span></div><i>:</i>
+      <div><b id="cd-s">00</b><span data-i="ui.countdown.seconds"></span></div>
+    </div>
+    <p class="done" id="cdDone" hidden data-i="ui.countdown.passed"></p>
+    <img class="strip" id="stripImg" alt="" loading="lazy">
+    <div class="calendar" id="calendar"></div>
+    <button class="btn" id="addCal" type="button" data-i="ui.calendar.add"></button>
+  </section>
+
+  <!-- SCREEN 4: VENUES -->
+  <section class="venues center" id="venues"></section>
+
+  <!-- SCREEN 5: SCHEDULE -->
+  <section class="olive center" id="schedule">
+    <h2 class="script" data-i="ui.schedule.title"></h2>
+    <ol class="timeline" id="timeline"></ol>
+  </section>
+
+  <!-- SCREEN 6: GALLERY -->
+  <section class="wine center gallery" id="gallery">
+    <h2 class="script" data-i="ui.gallery.title"></h2>
+    <div id="grid"></div>
+  </section>
+
+  <!-- DRESS CODE -->
+  <section class="olive center" id="dress">
+    <h2 class="script" data-i="dressCode.title"></h2>
+    <p class="lead" data-i="dressCode.description"></p>
+    <div class="swatches" id="swatches"></div>
+    <p class="avoid" id="avoid"></p>
+    <div class="dress-imgs" id="dressImgs"></div>
+  </section>
+
+  <!-- SCREEN 7: RSVP -->
+  <section class="photo rsvp" id="rsvp">
+    <form class="rsvp-paper" id="rsvpForm" novalidate>
+      <h2 class="script dark" data-i="ui.rsvp.title"></h2>
+      <p class="small dark" id="rsvpDeadline"></p>
+
+      <fieldset class="field">
+        <legend data-i="ui.rsvp.attendQ"></legend>
+        <label class="radio"><input type="radio" name="attend" value="yes"><span data-i="ui.rsvp.yes"></span></label>
+        <label class="radio"><input type="radio" name="attend" value="no"><span data-i="ui.rsvp.no"></span></label>
+      </fieldset>
+
+      <div class="field">
+        <label for="fullName" data-i="ui.rsvp.name"></label>
+        <input id="fullName" name="fullName" type="text" autocomplete="name" maxlength="80" data-ph="ui.rsvp.namePh">
+      </div>
+
+      <div class="field" id="guestsBox">
+        <label for="guests" data-i="ui.rsvp.guestsQ"></label>
+        <select id="guests" name="guests"></select>
+        <textarea id="extraNames" rows="2" maxlength="200" disabled></textarea>
+      </div>
+
+      <fieldset class="field">
+        <legend data-i="ui.rsvp.invitedByQ"></legend>
+        <label class="radio"><input type="radio" name="side" value="groom"><span data-i="ui.rsvp.groomSide"></span></label>
+        <label class="radio"><input type="radio" name="side" value="bride"><span data-i="ui.rsvp.brideSide"></span></label>
+      </fieldset>
+
+      <div class="field">
+        <label for="message" data-i="ui.rsvp.message"></label>
+        <textarea id="message" name="message" rows="3" maxlength="400"></textarea>
+      </div>
+
+      <p class="error" id="formError" role="alert" hidden></p>
+      <button class="btn dark" id="sendBtn" type="submit" data-i="ui.rsvp.send"></button>
+      <p class="thanks" id="thanks" role="status" hidden></p>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="wine center">
+    <p class="script big" data-i="couple.initials"></p>
+    <p class="small" id="footDate"></p>
+    <p class="lead" data-i="ui.footer.phrase"></p>
+    <p class="tiny" data-i="ui.footer.made"></p>
+  </footer>
+</main>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" hidden>
+  <button class="lb-btn lb-close" id="lbClose" type="button" data-label="ui.gallery.close">&times;</button>
+  <button class="lb-btn lb-prev" id="lbPrev" type="button" data-label="ui.gallery.prev">&#8249;</button>
+  <img id="lbImg" alt="">
+  <button class="lb-btn lb-next" id="lbNext" type="button" data-label="ui.gallery.next">&#8250;</button>
+</div>
+
+<!-- MUSIC -->
+<audio id="audio" loop preload="none"></audio>
+<button class="vinyl" id="vinyl" type="button" hidden><span class="vinyl-label"></span></button>
+
+<script src="js/config.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
