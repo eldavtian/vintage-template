@@ -23,13 +23,13 @@ const weddingConfig = {
   locations: {
     ceremony: {
       heading: "Պսակադրություն",
-      name: "ուրբ Հռիփսիմե եկեղեցի",
+      name: "Սուրբ Հռիփսիմե եկեղեցի",
       address: "Վաղարշապատ, Արմավիրի մարզ, Հայաստան",
       time: "15:30",
       mapsUrl: "",            // leave empty to build the link from the address
     },
     reception: {
-      heading: "Հարսանյաց ընթրիք",
+      heading: "Տոնակատարություն",
       name: "Avalon Hall",
       address: "Անկախության 1 փ․ 5/1",
       time: "18:00",

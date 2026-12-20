@@ -9,7 +9,7 @@ Edit only `js/config.js`. Add your own files:
 VS Code → install "Live Server" → right-click `index.html` → "Open with Live Server".
 
 ## Connect Google Sheets (RSVP)
-1. Create a new Google Sheet (sheets.new). Name it "Wedding RSVP".
+1. Create a new Google Sheet (sheets.new). Name it "".
 2. Menu: Extensions → Apps Script.
 3. Delete the sample code, paste all of `apps-script/Code.gs`, click Save.
 4. Deploy → New deployment → gear icon → "Web app".
