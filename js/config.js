@@ -50,7 +50,7 @@ const weddingConfig = {
     hero: "assets/images/vintage images copy/IMG_8249.JPG",     // photo behind the ivory plaque
     strip: "assets/images/vintage images copy/IMG_8247.JPG", // wide photo under the countdown
     rsvp: "assets/images/vintage images copy/IMG_8246.JPG",     // photo behind the RSVP envelope
-    envelope: "assets/images/velvet.jpg",                     // texture/colour of the envelope (try any burgundy texture)
+    envelope: "assets/images/velvet.webp",                     // texture/colour of the envelope (try any burgundy texture)
     seal: "assets/images/wax-seal.png",                       // wax seal on the envelope (transparent PNG)
     flower: "assets/images/flower.png",                       // flower lying on the envelope (transparent PNG)
     frame: "assets/images/frame.png"                          // gold oval frame in the gallery (transparent PNG)
@@ -121,7 +121,7 @@ const weddingConfig = {
       no: "Ցավոք, չեմ կարողանա",
       name: "Ձեր անուն ազգանունը",
       namePh: "Օրինակ՝ Արամ Սարգսյան",
-      guestsQ: "Քանի՞ հոգի կգաք այս հրավիրատոմսով",
+      guestsQ: "Հյուրերի քանակը",
       guestsHint: "Այս հրավիրատոմսը նախատեսված է առավելագույնը {n} հոգու համար",
       invitedByQ: "Ում կողմից եք հրավիրված",
       groomSide: "Փեսայի կողմից",
@@ -140,7 +140,7 @@ const weddingConfig = {
       thanksYes: "Շնորհակալություն։ Ձեր պատասխանը ստացվել է, անհամբեր սպասում ենք Ձեզ։",
       thanksNo: "Շնորհակալություն պատասխանի համար։ Կցավենք, որ չեք լինելու մեզ հետ։"
     },
-    footer: { phrase: "Սերը ամենագեղեցիկ պատմությունն է, որ գրում ենք միասին։", made: "Պատրաստված է սիրով" },
+    footer: { phrase: "Սերը ամենագեղեցիկ պատմությունն է, որ գրում ենք միասին։", made: "Epistle & co" },
     music: { play: "Միացնել երաժշտությունը", pause: "Դադարեցնել երաժշտությունը", missing: "Երաժշտության ֆայլը չի գտնվել" }
   }
 };
